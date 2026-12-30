@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asr-diarization-transcript-aligner"
+version = "0.1.0"
+description = "Aligns word-level ASR timestamps with speaker diarization segments, resolving boundary overlaps, merging intra-speaker micro-pauses, and formatting clean speaker-attributed transcript blocks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+asr-diarization-transcript-aligner = "asr_diarization_transcript_aligner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["asr_diarization_transcript_aligner*"]
